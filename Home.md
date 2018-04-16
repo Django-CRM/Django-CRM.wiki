@@ -3,7 +3,7 @@
 
 ### Demo:
 
-Here [Django-CRM](https://django-crm.micropyramid.com) You can have a quick walk-through of Django CRM.
+Browse through [Django-CRM](https://django-crm.micropyramid.com), Here you can have a quick walk-through of Django-CRM.
 
 
 Please look below for the Login Credentials
