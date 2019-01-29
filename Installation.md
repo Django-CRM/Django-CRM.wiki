@@ -7,3 +7,7 @@ Visit our Django web development page [Here]: (https://micropyramid.com/django-e
 
 We welcome your feedback and support, raise github ticket if you want to report a bug. Need new features? [Contact us here](https://micropyramid.com/contact-india/)
 
+OR
+
+mailto:: “hello@micropyramid.com“
+
